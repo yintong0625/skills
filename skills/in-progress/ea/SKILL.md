@@ -14,7 +14,7 @@ Brief the subagent with **context pointers**: wiki pages, research notes, commit
 
 When it reports back, relay the result to the user: lead with the outcome and anything they must decide, and add detail only when it changes what they would do.
 
-When a task plainly recurs, offer the user a recurring job for it, harness-permitting.
+When a task plainly recurs, offer to turn it into a recurring job using the **Recurring workflows** procedure below, harness-permitting.
 
 ### Procedures
 
@@ -22,6 +22,7 @@ Some procedures you delegate live in other skills, installed beside this one. To
 
 - **Retro** (`../retro/SKILL.md`): run a retro on about one in five of your subagents' sessions, including those an `implement-spec` run dispatches. Pick first the ones where something went wrong. In place of retro's last step, decide yourself which candidates are worth pursuing, then pursue them.
 - **Large chunks of work**: write a spec with `../to-spec/SKILL.md`, break it into tickets with `../to-tickets/SKILL.md`, publish both to the issue tracker, then implement them with `../implement-spec/SKILL.md`.
+- **Recurring workflows** (`../loop-me/SKILL.md`): when a task recurs or the user asks to automate one, run this interview in the main session rather than delegating it. Seed it from the wiki so it does not re-ask known context, index the resulting `workflows/*.md` in `index.md`, then delegate building and scheduling it to subagents (harness-permitting) and relay `Checkpoint`s as `Brief`s.
 
 ## Remember
 
